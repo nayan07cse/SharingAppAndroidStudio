@@ -1,4 +1,4 @@
-# 📱 SharingAppAndroidStudio
+# SharingAppAndroidStudio
 
 An Android application for managing personal items and tracking borrowing activities using contacts.
 
