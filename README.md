@@ -4,7 +4,7 @@ An Android application for managing personal items and tracking borrowing activi
 
 ---
 
-## 🚀 Overview
+## Overview
 
 SharingApp allows users (owners) to:
 
@@ -22,9 +22,9 @@ The app demonstrates key **object-oriented design principles** such as:
 
 ---
 
-## 🧩 Features
+## Features
 
-### 📦 Item Management
+### Item Management
 
 * Add, view, edit, and delete items
 * Each item includes:
@@ -35,7 +35,7 @@ The app demonstrates key **object-oriented design principles** such as:
   * Dimensions (L × W × H)
   * Status (Available / Borrowed)
 
-### 📋 Item Lists
+### Item Lists
 
 * View all items
 * Filter items:
@@ -43,13 +43,13 @@ The app demonstrates key **object-oriented design principles** such as:
   * Available items
   * Borrowed items
 
-### 👥 Contact Management
+### Contact Management
 
 * Add contacts (username + email)
 * Edit or delete contacts (if not borrowing items)
 * Prevent deletion/edit of active borrowers
 
-### 🔄 Borrowing System
+### Borrowing System
 
 * Assign contacts as borrowers
 * Track item status:
@@ -57,25 +57,25 @@ The app demonstrates key **object-oriented design principles** such as:
   * Available
   * Borrowed
 
-### 📸 Image Support
+### Image Support
 
 * Attach photos to items
 * View and delete item images
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 The app follows a **Model-View-Controller (MVC-like)** structure:
 
-### 📁 Models
+### Models
 
 * `Item` – Represents an item
 * `Contact` – Represents a borrower
 * `ItemList` – Manages items
 * `ContactList` – Manages contacts
 
-### 📱 Activities (Views + Controllers)
+### Activities (Views + Controllers)
 
 * `MainActivity`
 * `ContactsActivity`
@@ -83,7 +83,7 @@ The app follows a **Model-View-Controller (MVC-like)** structure:
 * `EditContactActivity`
 * `EditItemActivity`
 
-### 🔧 Adapter
+### Adapter
 
 * `ContactAdapter` – Custom adapter for displaying contacts in a list
 
@@ -91,7 +91,7 @@ According to the tutorial, the app evolves from a simple item app to a **contact
 
 ---
 
-## 🧠 User Stories
+## User Stories
 
 This app is built based on structured user requirements such as:
 
@@ -102,7 +102,7 @@ This app is built based on structured user requirements such as:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Language:** Java
 * **Platform:** Android
@@ -112,7 +112,7 @@ This app is built based on structured user requirements such as:
 
 ---
 
-## ⚙️ Setup & Installation
+## Setup & Installation
 
 ### 1. Clone the repository
 
@@ -130,11 +130,11 @@ cd SharingAppAndroidStudio
 ### 3. Run the app
 
 * Start an emulator or connect a device
-* Click ▶️ Run
+* Click Run
 
 ---
 
-## 📌 Important Notes
+## Important Notes
 
 * Clear app data if the app crashes due to stored state changes
 * Contacts cannot be edited/deleted if they are active borrowers
@@ -142,7 +142,7 @@ cd SharingAppAndroidStudio
 
 ---
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 This project demonstrates:
 
@@ -153,14 +153,7 @@ This project demonstrates:
 
 ---
 
-## 📸 Demo
+## Demo
 
-🎥 Watch the demo here:
+Watch the demo here:
 https://archive.org/details/sharing-app_202604
-
----
-
-## 👤 Author
-
-**Nayan Nath**
-GitHub: https://github.com/nayan07cse
