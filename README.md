@@ -157,3 +157,6 @@ This project demonstrates:
 
 Watch the demo here:
 https://archive.org/details/sharing-app_202604
+
+---
+*Developed as part of the Software Design and Architecture Specialization.*
